@@ -5,8 +5,9 @@
 # This conditional selects whether we are being included from the
 # kernel Makefile or not.
 
-LDDINC=$(PWD)/../include
-EXTRA_CFLAGS += -I$(LDDINC)
+#LDDINC=$(PWD)/../include
+#EXTRA_CFLAGS += -I$(LDDINC)
+ccflags-y += -I$(M)/../include
 
 ifeq ($(KERNELRELEASE),)
 
